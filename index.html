@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>GNAORE - Pour la Présidence</title>
+    <meta name="description" content="Lorem Ipsum is simply dummy text of the printing and typesetting industry." />
+    <link rel="stylesheet" href="./src/style.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗳️</text></svg>">
+</head>
+<body class="bg-gray-100 min-h-screen">
+    <main class="page-accueil relative w-full min-h-screen bg-gray-100">
+        <!-- Header -->
+        <header class="header relative w-full h-36 z-20">
+            <!-- Logo circulaire -->
+            <div class="absolute top-2 left-6 w-24 h-24 bg-white rounded-full flex flex-col items-center justify-center shadow-lg overflow-hidden">
+                <img src="IMG/logo_viateur.jpg" alt="Logo du collège" class="w-full h-full object-cover rounded-full">
+            </div>
+            
+            <!-- Navigation -->
+            <nav class="absolute top-16 right-24 flex gap-5 items-center" role="navigation" aria-label="Navigation principale">
+                <a href="#accueil" class="text-black hover:text-red-600 transition-colors font-medium text-sm no-underline">Accueil</a>
+                <a href="#presentation" class="text-black hover:text-red-600 transition-colors font-medium text-sm no-underline">À propos</a>
+                <a href="#programme" class="text-black hover:text-red-600 transition-colors font-medium text-sm no-underline">Programme</a>
+                <a href="#equipe" class="text-black hover:text-red-600 transition-colors font-medium text-sm no-underline">L'équipe</a>
+                <a href="#galerie" class="text-black hover:text-red-600 transition-colors font-medium text-sm no-underline">Galerie</a>
+                <a href="#suggestions" class="text-black hover:text-red-600 transition-colors font-medium text-sm no-underline">Suggestions</a>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="accueil" class="hero-section relative w-full min-h-[750px]" aria-labelledby="hero-title">
+            <!-- Photo du candidat -->
+            <img class="absolute -top-20 left-44 w-[465px] h-[693px] object-cover" src="IMG/image_accueil-removebg-preview.png" alt="Photo de GNAORE" />
+
+
+            <section class="absolute top-[510px] left-0 w-full flex h-[240px] rounded-b-lg overflow-hidden" aria-label="Sections supplémentaires">
+                <!-- Section 1 - Collège Saint-Viateur -->
+                <article class="flex-1 bg-black flex items-center justify-center cursor-pointer relative overflow-hidden group">
+                    <!-- Image de fond -->
+                    <div class="absolute inset-0 bg-cover bg-center opacity-60">
+                        <img src="IMG/St_viateur.jpg" alt="Collège Saint-Viateur" class="w-full h-full object-cover">
+                    </div>
+                    <!-- Overlay sombre -->
+                    <div class="absolute inset-0 bg-black opacity-40"></div>
+                    <!-- Contenu -->
+                    <div class="relative z-10 text-center text-white">
+                        <h2 class="font-bold text-2xl mb-2">🏫 Collège Saint-Viateur</h2>
+                        <p class="text-sm opacity-90">Notre école d'excellence</p>
+                    </div>
+                    <!-- Effet hover -->
+                    <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
+                </article>
+                
+                <!-- Section 2 - Élèves -->
+                <article class="flex-1 flex items-center justify-center cursor-pointer relative overflow-hidden group" style="background-color: #735859;">
+                    <!-- Image de fond -->
+                    <div class="absolute inset-0 bg-cover bg-center opacity-60">
+                        <img src="IMG/Elves.jpg" alt="Élèves" class="w-full h-full object-cover">
+                    </div>
+                    <!-- Overlay sombre -->
+                    <div class="absolute inset-0 bg-black opacity-40"></div>
+                    <!-- Contenu -->
+                    <div class="relative z-10 text-center text-white">
+                        <h2 class="font-bold text-2xl mb-2">👥 Nos Élèves</h2>
+                        <p class="text-sm opacity-90">Une communauté dynamique</p>
+                    </div>
+                    <!-- Effet hover -->
+                    <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
+                </article>
+                
+                <!-- Section 3 - Boîte à Suggestion -->
+                <article class="flex-1 flex items-center justify-center cursor-pointer relative overflow-hidden group" style="background-color: #d85457;" onclick="window.location.href='#suggestions'"> 
+                    <!-- Image de fond -->
+                    <div class="absolute inset-0 bg-cover bg-center opacity-60" >
+                        <img src="IMG/White election box _ Premium Vector.jpeg" alt="Boîte à Suggestion" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute inset-0 bg-black opacity-40"></div>
+                    <!-- Contenu -->
+                    <div class="relative z-10 text-center text-white">
+                        <h2 class="font-bold text-2xl mb-2">💡 Boîte à Suggestion</h2>
+                        <p class="text-sm opacity-90">Votre voix compte !</p>
+                    </div>
+                    <!-- Effet hover -->
+                    <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
+                </article>
+            </section>
+            
+            <!-- Contenu principal -->
+            <div class="absolute top-20 left-[712px] w-96 ml-24">
+                <h1 class="flex flex-col items-center text-center" id="hero-title">
+                    <!-- GNAORE -->
+                    <span class="font-medium text-black text-6xl leading-none mb-2">GNAORE</span>
+                    
+                    <!-- Pour la -->
+                    <span class="font-medium text-black text-2xl my-2">Pour la</span>
+                    
+                    <!-- PRÉSIDENCE -->
+                    <span class="font-medium text-black text-6xl leading-none mb-4">PRÉSIDENCE</span>
+                </h1>
+                
+                <!-- Description -->
+                <p class="font-medium text-black text-sm text-center mt-4">
+                    Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                </p>
+                
+                <!-- Bouton centré -->
+                <div class="flex justify-center mt-4">
+                    <a href="#programme" class="inline-flex items-center justify-center w-80 h-[65px] bg-red-600 hover:bg-red-800 rounded-lg text-white font-medium text-xl no-underline transition-all duration-300 transform hover:-translate-y-0.5" role="button">
+                        <span>Découvrez mon programme</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Présentation -->
+        <section id="presentation" class="relative w-full py-20 bg-white" aria-labelledby="presentation-title">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 id="presentation-title" class="text-5xl font-medium text-black mb-6">À propos de GNAORE</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Découvrez le parcours, la vision et les projets du candidat pour notre école.
+                    </p>
+                </div>
+                
+                <div class="max-w-6xl mx-auto">
+                    <div class="grid lg:grid-cols-2 gap-16 items-center mb-16">
+                        <!-- Photo principale -->
+                        <div class="relative">
+                            <div class="bg-gradient-to-br from-red-50/30 to-red-100/30 p-2 rounded-2xl">
+                                <img src="IMG/Image_presentation-removebg-preview.png" alt="GNAORE - Portrait officiel" 
+                                     class="w-full h-auto rounded-xl shadow-lg">
+                            </div>
+                            <!-- Badge de candidat -->
+                            <div class="absolute -top-4 -right-4 bg-red-600 text-white px-6 py-3 rounded-full font-medium shadow-lg">
+                                🗳️ Candidat 2024
+                            </div>
+                        </div>
+                        
+                        <!-- Présentation textuelle -->
+                        <div class="p-8 rounded-xl">
+                            <h1 class="text-3xl font-bold text-black mb-6">Qui suis-je ?</h1>
+                            <p class="text-gray-700 text-lg leading-relaxed mb-8">
+                                Je suis GNAORE, élève passionné et engagé au Collège Saint-Viateur d'Abidjan. 
+                                Depuis mon arrivée dans cette institution, j'ai toujours cru en l'importance de 
+                                représenter et de servir mes camarades élèves.
+                            </p>
+                            
+                            <h1 class="text-3xl font-bold text-black mb-6">Ma vision</h1>
+                            <p class="text-gray-700 text-lg leading-relaxed mb-8">
+                                Mon objectif est de créer un environnement d'apprentissage dynamique, inclusif et 
+                                innovant où chaque élève peut s'épanouir et contribuer au développement de notre école.
+                            </p>
+
+                            <h1 class="text-3xl font-bold text-black mb-6">Mes engagements</h1>
+                            <p class="text-gray-700 text-lg leading-relaxed">
+                                Je m'engage à moderniser les infrastructures et intégrer de nouvelles technologies 
+                                éducatives dans notre collège. Mon objectif est de renforcer les activités 
+                                parascolaires et promouvoir un dialogue ouvert entre tous les acteurs de la 
+                                communauté scolaire. Je veux garantir que chaque élève ait les ressources 
+                                nécessaires pour réussir et s'épanouir pleinement.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Projets et réalisations -->
+                    <div class="bg-gradient-to-r from-red-600 to-red-700 rounded-2xl p-12 text-white">
+                        <h3 class="text-3xl font-medium mb-8 text-center">Mes projets pour l'école</h3>
+                        
+                        <div class="grid md:grid-cols-3 gap-8">
+                            <!-- Projet 1 -->
+                            <div class="text-center">
+                                <div class="w-20 h-20 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </div>
+                                <h4 class="text-xl font-medium mb-3">Excellence académique</h4>
+                                <p class="text-red-100">Améliorer les conditions d'étude et les ressources pédagogiques pour tous les élèves.</p>
+                            </div>
+                            
+                            <!-- Projet 2 -->
+                            <div class="text-center">
+                                <div class="w-20 h-20 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                    </svg>
+                                </div>
+                                <h4 class="text-xl font-medium mb-3">Innovation technologique</h4>
+                                <p class="text-red-100">Moderniser l'infrastructure numérique et créer des espaces d'apprentissage connectés.</p>
+                            </div>
+                            
+                            <!-- Projet 3 -->
+                            <div class="text-center">
+                                <div class="w-20 h-20 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M16 4c0-1.11.89-2 2-2s2 .89 2 2-.89 2-2 2-2-.89-2-2zm4 18v-6h2.5l-2.54-7.63A1.5 1.5 0 0 0 18.54 8H16.5c-.8 0-1.54.37-2.01.99L13 12v6h3z"/>
+                                    </svg>
+                                </div>
+                                <h4 class="text-xl font-medium mb-3">Vie scolaire enrichie</h4>
+                                <p class="text-red-100">Développer des activités extra-scolaires et renforcer l'esprit de communauté.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Galerie de photos - Section commentée -->
+                    <!--
+                    <div class="mt-16">
+                        <h3 class="text-3xl font-medium text-black mb-8 text-center">📸 Moments marquants</h3>
+                        
+                        <div class="grid md:grid-cols-3 gap-6">
+                            <div class="bg-gray-200 h-64 rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+                                <img src="IMG/Image_presentation-removebg-preview.png" alt="GNAORE en action" 
+                                     class="w-full h-full object-cover">
+                            </div>
+                            
+                            <div class="bg-gray-200 h-64 rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+                                <img src="IMG/image_presentaion_deux-removebg-preview.png" alt="GNAORE - Portrait" 
+                                     class="w-full h-full object-cover">
+                            </div>
+                            
+                            <div class="bg-gray-200 h-64 rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+                                <img src="IMG/image_accueil-removebg-preview.png" alt="GNAORE - Candidat" 
+                                     class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                    -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Programme -->
+        <section id="programme" class="relative w-full py-20 bg-white" aria-labelledby="programme-title">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 id="programme-title" class="text-5xl font-medium text-black mb-6">Mon Programme</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Découvrez mes propositions concrètes pour améliorer la vie étudiante et faire évoluer notre école.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    <!-- Carte 1 - Éducation -->
+                    <div class="bg-gray-50 p-8 rounded-xl hover:shadow-lg transition-shadow duration-300">
+                        <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mb-6 mx-auto">
+                            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L13.09 8.26L20 9L13.09 9.74L12 16L10.91 9.74L4 9L10.91 8.26L12 2Z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-medium text-black mb-4 text-center">Éducation</h3>
+                        <p class="text-gray-600 text-center">
+                            Amélioration des équipements informatiques et création d'espaces d'étude modernes.
+                        </p>
+                    </div>
+
+                    <!-- Carte 2 - Égalité -->
+                    <div class="bg-gray-50 p-8 rounded-xl hover:shadow-lg transition-shadow duration-300">
+                        <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mb-6 mx-auto">
+                            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-medium text-black mb-4 text-center">Égalité</h3>
+                        <p class="text-gray-600 text-center">
+                            Lutte contre le harcèlement et promotion de la diversité dans notre école.
+                        </p>
+                    </div>
+
+                    <!-- Carte 3 - Innovation -->
+                    <div class="bg-gray-50 p-8 rounded-xl hover:shadow-lg transition-shadow duration-300">
+                        <div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mb-6 mx-auto">
+                            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27C12.59 16.41 11.11 17 9.5 17A6.5 6.5 0 0 1 3 10.5A6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-medium text-black mb-4 text-center">Innovation</h3>
+                        <p class="text-gray-600 text-center">
+                            Création de clubs technologiques et partenariats avec les entreprises.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Équipe -->
+        <section id="equipe" class="relative w-full py-20 bg-gray-50" aria-labelledby="equipe-title">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 id="equipe-title" class="text-5xl font-medium text-black mb-6">L'Équipe</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Rencontrez les personnes qui m'accompagnent dans cette campagne pour un meilleur avenir.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-4 gap-8 max-w-6xl mx-auto">
+                    <!-- Membre 1 -->
+                    <div class="text-center">
+                        <div class="w-32 h-32 bg-gray-300 rounded-full mx-auto mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face" alt="Membre équipe" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-medium text-black mb-2">Marie Dubois</h3>
+                        <p class="text-gray-600">Vice-présidente</p>
+                    </div>
+
+                    <!-- Membre 2 -->
+                    <div class="text-center">
+                        <div class="w-32 h-32 bg-gray-300 rounded-full mx-auto mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" alt="Membre équipe" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-medium text-black mb-2">Thomas Martin</h3>
+                        <p class="text-gray-600">Trésorier</p>
+                    </div>
+
+                    <!-- Membre 3 -->
+                    <div class="text-center">
+                        <div class="w-32 h-32 bg-gray-300 rounded-full mx-auto mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face" alt="Membre équipe" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-medium text-black mb-2">Sophie Leroy</h3>
+                        <p class="text-gray-600">Secrétaire</p>
+                    </div>
+
+                    <!-- Membre 4 -->
+                    <div class="text-center">
+                        <div class="w-32 h-32 bg-gray-300 rounded-full mx-auto mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face" alt="Membre équipe" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-medium text-black mb-2">Alexandre Petit</h3>
+                        <p class="text-gray-600">Communication</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Galerie -->
+        <section id="galerie" class="relative w-full py-20 bg-white" aria-labelledby="galerie-title">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 id="galerie-title" class="text-5xl font-medium text-black mb-6">Galerie</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Moments forts de notre campagne et événements organisés pour l'école.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                    <!-- Photo 1 -->
+                    <div class="bg-gray-200 h-64 rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+                        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=400&h=300&fit=crop" alt="Événement campagne" class="w-full h-full object-cover">
+                    </div>
+
+                    <!-- Photo 2 -->
+                    <div class="bg-gray-200 h-64 rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400&h=300&fit=crop" alt="Événement campagne" class="w-full h-full object-cover">
+                    </div>
+
+                    <!-- Photo 3 -->
+                    <div class="bg-gray-200 h-64 rounded-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+                        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=400&h=300&fit=crop" alt="Événement campagne" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Boîte à Suggestions -->
+        <section id="suggestions" class="relative w-full py-20 bg-gray-50" aria-labelledby="suggestions-title">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 id="suggestions-title" class="text-5xl font-medium text-black mb-6">Boîte à Suggestions</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Partagez vos idées, suggestions et avis pour améliorer notre école. Votre opinion compte !
+                    </p>
+                </div>
+                
+                <div class="max-w-4xl mx-auto">
+                    <!-- Formulaire de suggestions -->
+                    <div class="bg-white p-10 rounded-2xl shadow-lg">
+                        <form id="suggestionForm" class="space-y-6">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-lg font-medium text-gray-700 mb-3">Votre nom complet</label>
+                                    <input type="text" name="nom" required 
+                                           class="w-full px-6 py-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-red-600 focus:border-transparent text-lg"
+                                           placeholder="Votre nom">
+                                </div>
+                                <div>
+                                    <label class="block text-lg font-medium text-gray-700 mb-3">Email</label>
+                                    <input type="email" name="email" required 
+                                           class="w-full px-6 py-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-red-600 focus:border-transparent text-lg"
+                                           placeholder="votre.email@example.com">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-lg font-medium text-gray-700 mb-3">Catégorie de votre suggestion</label>
+                                <input type="text" name="category" id="categoryInput" required 
+                                       class="w-full px-6 py-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-red-600 focus:border-transparent text-lg"
+                                       placeholder="Ex: Éducation, Infrastructure, Sports, Culture, Environnement...">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-lg font-medium text-gray-700 mb-3">Type de retour</label>
+                                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                                    <label class="flex items-center space-x-2 cursor-pointer">
+                                        <input type="radio" name="type" value="suggestion" class="text-red-600 focus:ring-red-600" checked>
+                                        <span class="text-gray-700">💡 Suggestion</span>
+                                    </label>
+                                    <label class="flex items-center space-x-2 cursor-pointer">
+                                        <input type="radio" name="type" value="avis" class="text-red-600 focus:ring-red-600">
+                                        <span class="text-gray-700">⭐ Avis</span>
+                                    </label>
+                                    <label class="flex items-center space-x-2 cursor-pointer">
+                                        <input type="radio" name="type" value="probleme" class="text-red-600 focus:ring-red-600">
+                                        <span class="text-gray-700">⚠️ Problème</span>
+                                    </label>
+                                    <label class="flex items-center space-x-2 cursor-pointer">
+                                        <input type="radio" name="type" value="felicitation" class="text-red-600 focus:ring-red-600">
+                                        <span class="text-gray-700">👏 Félicitation</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-lg font-medium text-gray-700 mb-3">Votre message</label>
+                                <textarea name="message" rows="6" required 
+                                          class="w-full px-6 py-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-red-600 focus:border-transparent text-lg resize-none"
+                                          placeholder="Décrivez votre suggestion, avis ou idée en détail..."></textarea>
+                            </div>
+                            
+                            <div class="flex items-center space-x-3">
+                                <input type="checkbox" name="anonymous" id="anonymous" class="text-red-600 focus:ring-red-600">
+                                <label for="anonymous" class="text-gray-700 cursor-pointer">
+                                    Soumettre de manière anonyme
+                                </label>
+                            </div>
+                            
+                            <div class="space-y-4">
+                                <button type="submit" 
+                                        class="w-full bg-red-600 hover:bg-red-700 text-white font-medium py-4 px-8 rounded-xl transition-all duration-300 text-lg transform hover:-translate-y-0.5 shadow-lg">
+                                    <span class="flex items-center justify-center space-x-2">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z"/>
+                                        </svg>
+                                        <span>Sauvegarder ma suggestion</span>
+                                    </span>
+                                </button>
+                                
+                                <div class="text-center text-gray-600 mb-4">
+                                    <p class="text-sm">Ou partagez directement :</p>
+                                </div>
+                                
+                                <div class="grid grid-cols-2 gap-4">
+                                    <button type="button" id="sendEmailBtn" 
+                                            class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-6 rounded-xl transition-all duration-300 text-lg transform hover:-translate-y-0.5 shadow-lg">
+                                        <span class="flex items-center justify-center space-x-2">
+                                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                                            </svg>
+                                            <span>Envoyer par Email</span>
+                                        </span>
+                                    </button>
+                                    
+                                    <button type="button" id="sendWhatsAppBtn" 
+                                            class="bg-green-600 hover:bg-green-700 text-white font-medium py-3 px-6 rounded-xl transition-all duration-300 text-lg transform hover:-translate-y-0.5 shadow-lg">
+                                        <span class="flex items-center justify-center space-x-2">
+                                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+                                            </svg>
+                                            <span>Envoyer par WhatsApp</span>
+                                        </span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <!-- Informations sur les suggestions -->
+                    <div class="mt-12 text-center">
+                        <div class="bg-white p-8 rounded-xl shadow-lg">
+                            <h3 class="text-2xl font-medium text-black mb-4">Pourquoi vos suggestions sont importantes ?</h3>
+                            <div class="grid md:grid-cols-3 gap-6 text-gray-600">
+                                <div class="flex flex-col items-center">
+                                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                                        <svg class="w-8 h-8 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                    </div>
+                                    <p class="text-center">Amélioration continue de notre école</p>
+                                </div>
+                                <div class="flex flex-col items-center">
+                                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4">
+                                        <svg class="w-8 h-8 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"/>
+                                        </svg>
+                                    </div>
+                                    <p class="text-center">Participation active des étudiants</p>
+                                </div>
+                                <div class="flex flex-col items-center">
+                                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-4">
+                                        <svg class="w-8 h-8 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                    </div>
+                                    <p class="text-center">Innovation et créativité</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="relative w-full bg-gray-900 text-white py-16">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-4 gap-8 mb-12">
+                    <!-- Logo et description -->
+                    <div class="md:col-span-2">
+                        <div class="flex items-center space-x-4 mb-6">
+                            <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center">
+                                <img src="IMG/logo_viateur.jpg" alt="Logo" class="w-12 h-12 object-cover rounded-full">
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-medium">GNAORE</h3>
+                                <p class="text-gray-400">Pour la Présidence</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 text-lg leading-relaxed max-w-md">
+                            Ensemble, construisons un avenir meilleur pour notre école. Votre voix compte, votre soutien fait la différence.
+                        </p>
+                    </div>
+
+                    <!-- Liens rapides -->
+                    <div>
+                        <h4 class="text-xl font-medium mb-6">Liens rapides</h4>
+                        <ul class="space-y-3">
+                            <li><a href="#accueil" class="text-gray-300 hover:text-white transition-colors">Accueil</a></li>
+                            <li><a href="#presentation" class="text-gray-300 hover:text-white transition-colors">À propos</a></li>
+                            <li><a href="#programme" class="text-gray-300 hover:text-white transition-colors">Programme</a></li>
+                            <li><a href="#equipe" class="text-gray-300 hover:text-white transition-colors">L'équipe</a></li>
+                            <li><a href="#galerie" class="text-gray-300 hover:text-white transition-colors">Galerie</a></li>
+                            <li><a href="#suggestions" class="text-gray-300 hover:text-white transition-colors">Suggestions</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact -->
+                    <div>
+                        <h4 class="text-xl font-medium mb-6">Contact</h4>
+                        <div class="space-y-3">
+                            <p class="text-gray-300">📧 gnaore.presidence@gmail.com</p>
+                            <p class="text-gray-300">📍 Collège Saint Viateur d'Abidjan</p>
+                            <p class="text-gray-300">📞 +225 07 89 50 23 11</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ligne de séparation -->
+                <div class="border-t border-gray-700 pt-8">
+                    <div class="flex flex-col md:flex-row justify-between items-center">
+                        <p class="text-gray-400 mb-4 md:mb-0">
+                            © 2024 GNAORE - Tous droits réservés
+                        </p>
+                        <div class="flex space-x-6">
+                            <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.746-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Footer Cards -->
+        
+    </main>
+    
+
+    <!-- Script Firebase -->
+    <script type="module" src="./src/firebase.js"></script>
+    <script type="module" src="./src/admin.js"></script>
+    <script type="module" src="./src/email-whatsapp.js"></script>
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>
